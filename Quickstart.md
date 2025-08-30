@@ -18,10 +18,11 @@ cp .env.example .env
 # populate credentials
 
 
-
+**Run Dev**
 npm run dev:server
 npm run dev:web
+Visit http://localhost:3000/
 
-
+**Run Demo**
 node scripts/extract_style.js --file demos/example_track.wav --out demos/output.json
 node scripts/generate_prompt.js --style demos/output.json --title "Revolution" --artist "Test" --out prompt.yaml
