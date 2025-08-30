@@ -26,3 +26,7 @@ Visit http://localhost:3000/
 **Run Demo**
 node scripts/extract_style.js --file demos/example_track.wav --out demos/output.json
 node scripts/generate_prompt.js --style demos/output.json --title "Revolution" --artist "Test" --out prompt.yaml
+
+# Notes
+Use high-quality audio for best results
+.env must be correctly set before running any commands
