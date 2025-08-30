@@ -1,7 +1,7 @@
 
 ---
 
-### **3️⃣ Features & Modes (Dedicated Page)**
+### **3️⃣ Features & Modes **
 ```markdown
 # 🎨 Features & Modes
 
