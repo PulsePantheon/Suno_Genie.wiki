@@ -16,3 +16,12 @@ npm install
 pip install -r server/requirements.txt
 cp .env.example .env
 # populate credentials
+
+
+
+npm run dev:server
+npm run dev:web
+
+
+node scripts/extract_style.js --file demos/example_track.wav --out demos/output.json
+node scripts/generate_prompt.js --style demos/output.json --title "Revolution" --artist "Test" --out prompt.yaml
